@@ -1,2 +1,5 @@
-FROM php:8.2-apache
-COPY . /var/www/html/
+
+FROM python:3.11-slim
+WORKDIR /app
+COPY app.py .
+CMD ["python", "app.py"]
